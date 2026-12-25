@@ -206,8 +206,41 @@
  ],
  "calendario_linha_do_tempo": "korvil-app/kod/konector/calendario-linha-do-tempo.js",
  "historico": "dentro de cada repositorio, por camadas ano/fase/mes/semana/dia/hora, ancora de cada 3 min; trabalho real de cada IA no repo dela; usa = ancoras anteriores de todas",
- "versao": "V134",
+ "versao": "V138",
  "dono_historico_calendario": "ESCRITUARIO: salva e organiza cada um dentro dos dados e informacoes do ESCRITUARIO; envia compactado para prompts normais e mestres do GENESIS; GENESIS atualiza mantendo atualizacoes totais e repassa nos fluxos juntando com a proxima linha do tempo",
  "v135_konvertor": "qualquer arquivo/ZIP pesado sem bloquear; extrair, entender, classificar pelo foco, enviar a cada repo; ferramentas dos repos em uso real; historico voltar qualquer versao + todos os repos",
- "v136_execucao_tempo_real": "chat do Kai executa na hora (aplica, posta no repo da dona pelo korvil-genesis, volta para o app); todas instantaneo tempo real todas com todas; nunca recusa generica"
+ "v136_execucao_tempo_real": "chat do Kai executa na hora (aplica, posta no repo da dona pelo korvil-genesis, volta para o app); todas instantaneo tempo real todas com todas; nunca recusa generica",
+ "v138_voz_todas": {
+  "dono_voz": "K-ONVERSA (konversa/voz)",
+  "nomes_simples": [
+   "Korvil",
+   "Kalma",
+   "Kafortunado",
+   "Ktp",
+   "Sistema K",
+   "Genesis",
+   "Kod",
+   "Konector",
+   "Estrutuario",
+   "Kuantus",
+   "Sok",
+   "Alfa",
+   "Klone",
+   "Kor",
+   "Kbd",
+   "Konversa",
+   "Armagedom",
+   "Forja",
+   "Komfome",
+   "Kai",
+   "Keditor",
+   "Escrituario",
+   "Apocalipse",
+   "Omega",
+   "Kl",
+   "Kara"
+  ],
+  "regra": "chamar nome simples acorda na hora, bip e resposta, bolinha e chat mostram a IA chamada, ela executa direto no repo dela, um chama qualquer outro, tela ligada/apagada",
+  "aprendizado": "K-TP treina ALFA, K-B.D logicas do K-O.D, K-O.D codifica, combinacoes infinitas"
+ }
 }
