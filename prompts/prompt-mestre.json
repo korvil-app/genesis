@@ -207,5 +207,6 @@
  "calendario_linha_do_tempo": "korvil-app/kod/konector/calendario-linha-do-tempo.js",
  "historico": "dentro de cada repositorio, por camadas ano/fase/mes/semana/dia/hora, ancora de cada 3 min; trabalho real de cada IA no repo dela; usa = ancoras anteriores de todas",
  "versao": "V134",
- "dono_historico_calendario": "ESCRITUARIO: salva e organiza cada um dentro dos dados e informacoes do ESCRITUARIO; envia compactado para prompts normais e mestres do GENESIS; GENESIS atualiza mantendo atualizacoes totais e repassa nos fluxos juntando com a proxima linha do tempo"
+ "dono_historico_calendario": "ESCRITUARIO: salva e organiza cada um dentro dos dados e informacoes do ESCRITUARIO; envia compactado para prompts normais e mestres do GENESIS; GENESIS atualiza mantendo atualizacoes totais e repassa nos fluxos juntando com a proxima linha do tempo",
+ "v135_konvertor": "qualquer arquivo/ZIP pesado sem bloquear; extrair, entender, classificar pelo foco, enviar a cada repo; ferramentas dos repos em uso real; historico voltar qualquer versao + todos os repos"
 }
